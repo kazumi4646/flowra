@@ -7,6 +7,11 @@
     <link rel="icon" type="image/png" href="{{ asset('images/icons/sprout.png') }}">
     <link rel="shortcut icon" href="{{ asset('images/icons/sprout.png') }}">
     <meta name="description" content="Flowra adalah aplikasi manajemen keuangan pribadi modern dengan multi-rekening, anggaran bulanan, transaksi rutin, pencatatan hutang piutang, dan laporan arus kas yang intuitif.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Flowra — Kelola Keuanganmu!">
+    <meta property="og:description" content="Flowra adalah aplikasi manajemen keuangan pribadi modern dengan multi-rekening, anggaran bulanan, transaksi rutin, pencatatan hutang piutang, dan laporan arus kas yang intuitif.">
+    <meta property="og:url" content="https://flowra-rust.vercel.app/">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
